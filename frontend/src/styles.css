@@ -1,0 +1,6 @@
+/* Minimal styles for demo */
+html,body,#root{height:100%}
+body{margin:0;background:#f7fafc;color:#111827}
+input,select,button{padding:8px;margin:6px 0}
+button{cursor:pointer}
+canvas{display:block}
